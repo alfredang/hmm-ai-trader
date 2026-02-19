@@ -1,0 +1,8 @@
+yfinance
+hmmlearn
+numpy
+pandas
+scikit-learn
+flask
+flask-cors
+ta
